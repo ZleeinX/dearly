@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-blush text-ink font-body antialiased; }
+h1, h2, h3 { @apply font-display; }
+.card { @apply bg-white/80 rounded-3xl shadow-[0_10px_40px_rgba(139,82,104,0.12)] border border-softpink p-6; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-full bg-burgundy text-white px-6 py-3 font-medium transition hover:opacity-90 disabled:opacity-50; }
+.btn-ghost { @apply inline-flex items-center justify-center gap-2 rounded-full border border-rose text-burgundy px-6 py-3 font-medium transition hover:bg-softpink; }
+.input { @apply w-full rounded-2xl border border-rose/60 bg-white px-4 py-3 outline-none focus:border-burgundy; }
