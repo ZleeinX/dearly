@@ -27,6 +27,6 @@ export async function POST(req: Request) {
     song_url: String(b.songUrl || "").slice(0, 500) || null,
     reveal_at: b.revealAt || null,
   });
-  if (error) return NextResponse.json({ error: "Gagal menyimpan surat." }, { status: 500 });
+  if (error) { console.error("letters insert error:", error); return NextResponse.json({ error: "Gagal menyimpan surat." }, { status: 500 }); }
   return NextResponse.json({ token });
 }
